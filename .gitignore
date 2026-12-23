@@ -1,0 +1,8 @@
+*.pem
+*credentials*
+*accessKeys*
+.aws/
+.env
+__pycache__/
+resultat/
+*.csv

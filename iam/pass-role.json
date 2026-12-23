@@ -1,0 +1,10 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "PassEC2Role", "Effect": "Allow", "Action": "iam:PassRole",
+      "Resource": "arn:aws:iam::<ACCOUNT_ID>:role/EMREC2Role-TP",
+      "Condition": { "StringLike": { "iam:PassedToService": "ec2.amazonaws.com*" } }
+    }
+  ]
+}
